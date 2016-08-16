@@ -1,4 +1,4 @@
-# live_plot.py -h
+live_plot.py -h
 ```
 usage: live_plot.py [-h] [-d SERIALDEVICE] [-b BAUDRATE] [-n SAMPLES]
                     [-ymin YMINIMUM] [-ymax YMAXIMUM] [-p PLOTS] [-r ROWS]
